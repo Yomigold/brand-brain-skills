@@ -29,7 +29,7 @@ Built by **Sufficient Grace (Aladetuyi Mayowa)**, a Lagos founder, from the exac
 
 ### Claude Code
 ```bash
-git clone https://github.com/<your-username>/brand-brain-skills.git
+git clone https://github.com/Yomigold/brand-brain-skills.git
 cp -r brand-brain-skills/skills/* ~/.claude/skills/
 ```
 Then edit `~/.claude/skills/brand-brain/references/brand-brain.md`, or ask Claude to "set up my brand brain".
