@@ -1,5 +1,7 @@
 # Brand Brain Skills
 
+[Português](docs/README.pt.md)
+
 **Free Claude skills that make AI write, design and build like *your* brand, not like a robot.**
 
 Most people re-explain their brand to AI in every single chat: their tone, their colours, the words they never use, how they want things done. These skills fix that. You fill in one **Brand Brain** file once (or let Claude interview you), and every skill reads it before it writes a caption, designs a carousel or plans an app.
